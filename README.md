@@ -27,6 +27,16 @@ Lately, I've been exploring Rust, native desktop interfaces, local-first archite
       <a href="https://apps.apple.com/us/app/reptiles-hub/id6753651952">App Store</a> · <a href="https://www.rustore.ru/catalog/app/gre4a.com.reptileshub">RuStore</a>
     </td>
   </tr>
+  <tr>
+    <td width="84" align="center">
+      <img src="assets/raker-rounded.svg" width="64" alt="Raker icon">
+    </td>
+    <td>
+      <strong>Raker</strong> · iOS<br>
+      A local-network companion for Klipper and Moonraker 3D printers, with live monitoring, camera streaming and print management.<br>
+      <a href="https://apps.apple.com/ru/app/raker/id6775079600">App Store</a>
+    </td>
+  </tr>
 </table>
 
 ## Open source
