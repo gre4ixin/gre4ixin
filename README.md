@@ -1,66 +1,35 @@
-<h3 align="center">
-  Hi, i'm Pavel, welcome to my Github profile!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
- 
-### 👨‍💻 Programming languages
+# Pavel Grechikhin
 
-<p>
-  <a href="#"><img alt="Swift" src="https://img.shields.io/badge/-Swift-FFFFFF?logo=Swift&logoColor=orange"></a>
-  <a href="#"><img alt="Objective-C" src="https://img.shields.io/badge/-ObjectiveC-FFFFFF?logo=Apple&logoColor=black"></a>
-  <a href="#"><img alt="Python" src="https://img.shields.io/badge/Python-14354C.svg?logo=python&logoColor=white"></a>
-</p>
+**Software engineer · Apple platforms · Developer tools**
 
-#
+I build native applications for iOS and macOS, along with tools for developing and shipping software. Swift is my primary language. I'm also exploring Rust, TypeScript, local-first systems and AI coding workflows.
 
-### 🧰 Frameworks and libraries
-<p>
-  <a href="#"><img alt="SwiftUI" src="https://img.shields.io/badge/-SwiftUI-FFFFFF?logo=Swift&logoColor=blue"></a>
-  <a href="#"><img alt="UIKit" src="https://img.shields.io/badge/-UIKit-FFFFFF?logo=Apple&logoColor=black"></a>
-  <a href="#"><img alt="SnapKit" src="https://img.shields.io/badge/-SnapKit-0078d7?logo=ObjectiveC&logoColor=orange"></a>
-  <a href="#"><img alt="RxSwift" src="https://img.shields.io/badge/-RxSwift-FFFFFF?logo=ReactiveX&logoColor=purple"></a>
-  <a href="#"><img alt="RxCocoa" src="https://img.shields.io/badge/-RxCocoa-FFFFFF?logo=ReactiveX&logoColor=purple"></a>
-  <a href="#"><img alt="Combine" src="https://img.shields.io/badge/-Combine-FFFFFF?logo=Apple&logoColor=black"></a>
-  <a href="#"><img alt="Combine" src="https://img.shields.io/badge/-Redux-764ABC?logo=Redux&logoColor=black"></a>
-</p>
+## Selected products
 
-#
+**[Ponchik](https://github.com/gre4ixin/ponchik-mac)** · macOS / iOS  
+A native workspace for AI coding agents on your Mac, with your iPhone as a remote.  
+[Website](https://ponchik-app.netlify.app) · [Mac releases](https://github.com/gre4ixin/ponchik-mac/releases/latest)
 
-### 🗄️ Database
-<p>
-  <a href="#"><img alt="Realm" src ="https://img.shields.io/badge/Realm-4ea94b.svg?logo=Realm&logoColor=white"></a>
-  <a href="#"><img alt="CoreData" src="https://img.shields.io/badge/-CoreData-FFFFFF?logo=Apple&logoColor=black"></a>
-  <a href="#"><img alt="SwiftData" src="https://img.shields.io/badge/-SwiftData-FFFFFF?logo=Swift&logoColor=blue"></a>
-</p>
+**Reptiles Hub** · iOS / Android  
+An organizer for reptile keepers: animal records, feeding logs, reminders and collection management.  
+[App Store](https://apps.apple.com/us/app/reptiles-hub/id6753651952) · [RuStore](https://www.rustore.ru/catalog/app/gre4a.com.reptileshub)
 
-#
+## Open source
 
-### 💻 Software and tools
-<p>
-  <a href="#"><img alt="iOS" src="https://img.shields.io/badge/-iOS-FFFFFF?logo=iOS&logoColor=black"></a>
-  <a href="#"><img alt="Xcode" src="https://img.shields.io/badge/-Xcode-FFFFFF?logo=Xcode&logoColor=blue"></a>
-  <a href="#"><img alt="Visual Studio Code" src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?logo=visual-studio-code&logoColor=white"></a>
-  <a href="#"><img alt="Git" src="https://img.shields.io/badge/Git-F05033.svg?logo=git&logoColor=white"></a>
-  <a href="#"><img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white"></a>
-  <a href="#"><img alt="Stack Overflow" src="https://img.shields.io/badge/-Stack%20Overflow-FE7A16?logo=stack-overflow&logoColor=white"></a>
-  <a href="#"><img alt="Markdown" src="https://img.shields.io/badge/Markdown-000000.svg?logo=markdown&logoColor=white"></a>
-</p>
+| Project | Description |
+| :--- | :--- |
+| [AsyncLocationKit](https://github.com/AsyncSwift/AsyncLocationKit) | Swift concurrency wrapper for CoreLocation, with async/await and AsyncStream. |
+| [App Store Connect for n8n](https://github.com/gre4ixin/n8n-nodes-appstore-connect) | TypeScript community node for TestFlight, app management, reviews and sales reports. |
+| [ReduxUI](https://github.com/gre4ixin/ReduxUI) | Redux-inspired architecture for iOS applications. |
 
-#
+Earlier Swift projects: [FlowDirection](https://github.com/gre4ixin/FlowDirection) · [ReactorKit Template](https://github.com/gre4ixin/ReactorKit-Template)
 
-### 🔧 My open source projects
-<p>
-  <a href="https://github.com/AsyncSwift/AsyncLocationKit"><img alt="Async Location" src="https://img.shields.io/badge/AsyncLocationKit%20%F0%9F%93%8D-v1.6.2-green"</a>
-  <a href="https://github.com/gre4ixin/ReduxUI"><img alt="ReduxUI" src="https://img.shields.io/badge/%F0%9F%92%8E%20ReduxUI-v1.0.0-blue"</a>
-</p>
-  
-#
+## Technical focus
 
-### 📨 Contact with me
-<p>
-  <a href="https://t.me/gre4ixin"><img alt="Telegram" src="https://img.shields.io/badge/-Telegram-FFFFFF?logo=Telegram&logoColor=white"</a>
-  <a href="https://www.linkedin.com/in/pavel-grechikhin"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-FFFFFF?logo=LinkedIn&logoColor=blue"</a>
-  <a href="https://leetcode.com/gre4ixin/"><img alt="Leetcode" src="https://img.shields.io/badge/-Leetcode-D3D3D3?logo=Leetcode&logoColor=white"</a>
-</p>
-    
-#
+- **Apple platforms:** Swift, Objective-C, UIKit, AppKit, SwiftUI
+- **Beyond Apple:** Rust, TypeScript, SQLite, Docker
+- **Interests:** native desktop interfaces, developer experience, application architecture, AI agents and MCP
+
+---
+
+[Telegram](https://t.me/gre4ixin) · [LinkedIn](https://www.linkedin.com/in/pavel-grechikhin)
