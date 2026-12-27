@@ -33,7 +33,6 @@ Lately, I've been exploring Rust, native desktop interfaces, local-first archite
 
 - **[AsyncLocationKit](https://github.com/AsyncSwift/AsyncLocationKit)** — CoreLocation without delegate boilerplate, using async/await and AsyncStream.
 - **[ReduxUI](https://github.com/gre4ixin/ReduxUI)** — a Redux-inspired approach to application architecture in Swift.
-- **[FlowDirection](https://github.com/gre4ixin/FlowDirection)** — coordinator-based navigation with RxSwift.
 - **[ReactorKit Template](https://github.com/gre4ixin/ReactorKit-Template)** — Xcode templates for ReactorKit projects.
 
 ## Toolbox
