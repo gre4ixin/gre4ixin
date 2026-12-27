@@ -9,7 +9,7 @@ Lately, I've been exploring Rust, native desktop interfaces, local-first archite
 <table>
   <tr>
     <td width="84" align="center">
-      <img src="https://raw.githubusercontent.com/gre4ixin/ponchik-mac/main/assets/icon.png" width="64" alt="Ponchik icon">
+      <img src="assets/ponchik-rounded.svg" width="64" alt="Ponchik icon">
     </td>
     <td>
       <strong><a href="https://github.com/gre4ixin/ponchik-mac">Ponchik</a></strong> · macOS / iOS<br>
@@ -19,7 +19,7 @@ Lately, I've been exploring Rust, native desktop interfaces, local-first archite
   </tr>
   <tr>
     <td width="84" align="center">
-      <img src="https://raw.githubusercontent.com/gre4ixin/reptileshub/main/public/logo.png" width="64" alt="Reptiles Hub icon">
+      <img src="assets/reptiles-hub-rounded.svg" width="64" alt="Reptiles Hub icon">
     </td>
     <td>
       <strong>Reptiles Hub</strong> · iOS / Android<br>
